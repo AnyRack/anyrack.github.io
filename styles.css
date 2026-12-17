@@ -1256,7 +1256,8 @@ p {
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: 14px;
+  letter-spacing: 0.02em;
   font-weight: 700;
   border: 1px solid var(--bg-dark-border);
   flex-shrink: 0;
