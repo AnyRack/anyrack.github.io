@@ -135,7 +135,7 @@
           if (res.ok) {
             form.reset();
             statusEl.className = 'form-status form-status--ok is-visible';
-            statusEl.textContent = 'Received. AJ and Dan will review your note and get back to you within one business day.';
+            statusEl.textContent = 'Received. We will review your note and get back to you within one business day.';
           } else {
             throw new Error('Submission error');
           }
