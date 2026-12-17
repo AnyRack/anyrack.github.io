@@ -97,7 +97,8 @@
      paste your endpoint URL below. Until then, submissions open a pre-filled
      email draft and show a clean on-page confirmation.
      ------------------------------------------------------------------------ */
-  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/hello@anyrack.net';
+  const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_KEY = '08d2ba5f-6aee-4029-8338-5131bbc7be6f';
   const CONTACT_EMAIL = 'hello@anyrack.net';
 
   const form = document.querySelector('[data-contact-form]');
@@ -121,9 +122,9 @@
       }
 
       if (FORM_ENDPOINT) {
-        data.append('_subject', `Engineering study inquiry — ${company}`);
-        data.append('_template', 'table');
-        data.append('_captcha', 'false');
+        data.append('access_key', WEB3FORMS_KEY);
+        data.append('subject', `Engineering study inquiry — ${company}`);
+        data.append('from_name', 'AnyRack website');
         try {
           const res = await fetch(FORM_ENDPOINT, {
             method: 'POST',
