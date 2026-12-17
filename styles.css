@@ -1204,6 +1204,54 @@ p {
   color: var(--ink-on-dark-muted);
 }
 
+/* Sample deliverable (Study page) */
+.sample-doc {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.sample-doc .arch-card-bar { background: var(--bg-dark); color: var(--ink-on-dark-muted); border-bottom: 0; }
+.sample-doc .arch-note { background: var(--bg-muted); border-top: 1px solid var(--border); color: var(--ink-muted); }
+.sample-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.sample-panel {
+  padding: 26px 26px 28px;
+  border-right: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+}
+.sample-panel:nth-child(4) { border-right: 0; }
+.sample-panel--wide { grid-column: 1 / -1; border-right: 0; border-top: 0; }
+.sample-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.sample-layout { width: 100%; height: auto; display: block; }
+.sample-layout .sl-t { font-family: var(--font-mono); font-size: 11px; font-weight: 600; fill: var(--ink); letter-spacing: .04em; }
+.sample-layout .sl-a { fill: var(--accent-hover); }
+.sample-layout .sl-s { font-family: var(--font-body); font-size: 10px; fill: var(--ink-muted); }
+.sample-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.sample-table td, .sample-table th { padding: 8px 0; border-bottom: 1px solid var(--bg-muted); text-align: left; }
+.sample-table td:last-child, .sample-table th:last-child { text-align: right; font-family: var(--font-mono); font-size: 13px; color: var(--ink); }
+.sample-table td:first-child { color: var(--ink-secondary); }
+.sample-table--3 td:nth-child(2), .sample-table--3 th:nth-child(2) { text-align: right; font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); }
+.sample-table th { font-family: var(--font-mono); font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-muted) !important; }
+.sample-table td + td, .sample-table th + th { padding-left: 14px; }
+.sample-total td { font-weight: 700; color: var(--ink) !important; border-top: 1.5px solid var(--ink); }
+@media (max-width: 1024px) {
+  .sample-grid { grid-template-columns: 1fr; }
+  .sample-panel { border-right: 0; }
+  .sample-panel--wide { overflow-x: auto; }
+  .sample-layout { min-width: 560px; }
+}
+
 /* ==========================================================================
    About Page
    ========================================================================== */
