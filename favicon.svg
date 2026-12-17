@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#111315"/>
+  <!-- Outer rack uprights -->
+  <rect x="13" y="13" width="5" height="38" rx="1.5" fill="#F5F4F0"/>
+  <rect x="46" y="13" width="5" height="38" rx="1.5" fill="#F5F4F0"/>
+  <!-- Cross beams -->
+  <rect x="18" y="22" width="28" height="4" fill="#D9531E"/>
+  <rect x="18" y="38" width="28" height="4" fill="#D9531E"/>
+  <!-- Modular bay totes -->
+  <rect x="21" y="15" width="9" height="5" rx="1" fill="#F5F4F0" opacity="0.88"/>
+  <rect x="33" y="15" width="10" height="5" rx="1" fill="#F5F4F0" opacity="0.45"/>
+  <rect x="21" y="29" width="13" height="7" rx="1" fill="#F5F4F0" opacity="0.88"/>
+  <rect x="36" y="29" width="7" height="7" rx="1" fill="#D9531E"/>
+</svg>
