@@ -97,7 +97,7 @@
      paste your endpoint URL below. Until then, submissions open a pre-filled
      email draft and show a clean on-page confirmation.
      ------------------------------------------------------------------------ */
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/hello@anyrack.net';
   const CONTACT_EMAIL = 'hello@anyrack.net';
 
   const form = document.querySelector('[data-contact-form]');
@@ -121,6 +121,9 @@
       }
 
       if (FORM_ENDPOINT) {
+        data.append('_subject', `Engineering study inquiry — ${company}`);
+        data.append('_template', 'table');
+        data.append('_captcha', 'false');
         try {
           const res = await fetch(FORM_ENDPOINT, {
             method: 'POST',
